@@ -34,9 +34,9 @@ def status() -> str:
 def screenshot() -> Image:
     """Capture primary desktop after explicit local consent."""
     approve("Compartilhar uma captura da tela com o cliente conectado?")
-    buf = io.BytesIO()
-    desktop().screenshot().save(buf, format="PNG")
-    return Image(data=buf.getvalue(), format="png")
+    with desktop().screenshot() as frame, io.BytesIO() as buf:
+        frame.save(buf, format="PNG")
+        return Image(data=buf.getvalue(), format="png")
 
 @mcp.tool()
 def click(x: int, y: int) -> str:

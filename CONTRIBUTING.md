@@ -1,0 +1,2 @@
+# Contributing
+Fork the repository, create a feature branch and submit a pull request. Use Python 3.11–3.13 in a virtual environment. Run the unit tests and MCP smoke test before submitting. Never commit credentials, personal screenshots, local paths or device identifiers. Desktop actions must preserve explicit consent, bounded scope and emergency stop. Report vulnerabilities privately to the maintainer, not in public issues.

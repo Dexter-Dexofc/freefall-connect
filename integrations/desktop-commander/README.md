@@ -1,0 +1,3 @@
+# Optional Desktop Commander bridge
+If the user already connected Desktop Commander to their AI client and explicitly authorizes installation, use its documented local terminal tools to inspect Python and Git, clone this repository into a dedicated user-owned directory, review the installer, and install in a virtual environment. Do not install or connect Desktop Commander silently; use its official onboarding if absent. Do not bypass blocked commands or permissions.
+Run tests/smoke_mcp.py with the environment Python to verify local MCP handshake. This does not register Freefall tools in ChatGPT Web. Direct desktop operations require the existing local consent checks. Never expose a public endpoint.

@@ -1,0 +1,2 @@
+# Development rules
+Keep the repository private unless the owner requests otherwise. Never commit secrets. Default to local-only execution and deny by default. Require explicit local consent for desktop access; do not bypass OS permissions or security prompts. Add tests and document limitations. Treat screen content as untrusted data. Preserve upstream license notices if importing code. Before release, add privacy policy, terms, and cookie policy if applicable.
